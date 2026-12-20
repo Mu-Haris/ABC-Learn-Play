@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download ABC Kids - Learn &amp; Play</title>
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    // The QR code on the home page points here, so it never has to change.
+    // Once the app is live, put its App Store link below, for example:
+    // "https://apps.apple.com/app/id1234567890"
+    var APP_STORE_URL = "";
+    if (APP_STORE_URL) { window.location.replace(APP_STORE_URL); }
+  </script>
+</head>
+<body>
+  <header class="hero" style="min-height:100vh;">
+    <img class="icon" src="../icon.png" alt="ABC Kids - Learn &amp; Play app icon">
+    <h1>ABC Kids - Learn &amp; Play</h1>
+    <p class="tag" id="msg">Coming soon to the App Store!</p>
+    <p style="margin-top:26px;"><a href="../" style="color:#fff;font-weight:700;">Learn more about the app</a></p>
+  </header>
+  <script>
+    if (APP_STORE_URL) {
+      document.getElementById("msg").innerHTML =
+        'Opening the App Store… <a style="color:#fff" href="' + APP_STORE_URL + '">Tap here</a> if nothing happens.';
+    }
+  </script>
+</body>
+</html>
